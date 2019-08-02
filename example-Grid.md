@@ -1,3 +1,5 @@
+info: if you use templates, templates include init grid
+write `grid grid-tpl-col-3` or `grid-tpl-col-3` it's same
 ## 3 Column
 Version 1 - Template with name; 3 items
 ```
