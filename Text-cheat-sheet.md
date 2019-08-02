@@ -42,10 +42,10 @@ you need lang attribute in html tag
 * text-height-? = eg. text-height-16
 
 ## columns
-col = column
-c = count
-g = gap
-w = width
+col = column,
+c = count,
+g = gap,
+w = width,
 
 * text-col-c0
 * text-col-c1
