@@ -1,6 +1,8 @@
 ## container
-container have a max-width value
+container have a max-width value.
+
 Values Orientated on best breakpoints (Screen / Device height): 576, 768, 992, 1200
+
 Values Orientated on best full width (Screen / Device width): 1024, 1366, 1920 
 * container-? = eg. .container-1200 (Full-HD height as width)
 
