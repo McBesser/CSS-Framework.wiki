@@ -1,5 +1,3 @@
-# cheat sheet
-
 ## padding and margin
 0 to 100 in 4 steps and in 5 steps
 eg. 4, 8, 12, 16... 5, 10, 15, 20
