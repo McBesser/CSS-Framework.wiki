@@ -78,10 +78,10 @@ rule
 
 text-col-rule-color = default black add this as class and use style for define custom color `--text-col-rule-color: red`
 
-´´´
-.text-col-rule-color {column-rule-color: #000000 !important;}
-.text-col-rule-color {column-rule-color: var(--text-col-rule-color, #000000) !important;}
-´´´
+
+`.text-col-rule-color {column-rule-color: #000000 !important;}`
+`.text-col-rule-color {column-rule-color: var(--text-col-rule-color, #000000) !important;}`
+
 
 0 to 500 in 25 Steps eg. 0, 25, 50...
 * text-col-w? = eg. text-col-w25
@@ -89,9 +89,9 @@ text-col-rule-color = default black add this as class and use style for define c
 ## breakpoints
 eg. bp-1200-d-block
 
-* ? = eg. d-block = media: all
-* bp-0-? = eg. bp-0-d-block = min-width: 0px
-* bp-576-? = eg. bp-576-d-block = min-width: 576px
-* bp-768-? = eg. bp-768-d-block = min-width: 768px
-* bp-992-? = eg. bp-992-d-block = min-width: 992px
-* bp-1200-? = eg. bp-1200-d-block = min-width: 1200px
+* ? = eg. text-col-c1 = media: all
+* bp-0-? = eg. bp-0-text-col-c1 = min-width: 0px
+* bp-576-? = eg. bp-576-text-col-c1 = min-width: 576px
+* bp-768-? = eg. bp-768-text-col-c1 = min-width: 768px
+* bp-992-? = eg. bp-992-text-col-c1 = min-width: 992px
+* bp-1200-? = eg. bp-1200-text-col-c1 = min-width: 1200px
