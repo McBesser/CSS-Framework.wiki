@@ -1,21 +1,7 @@
 ## grid container (parent)
-```
-.grid,
-.grid-tpl-col-2,
-.grid-tpl-col-3,
-.grid-tpl-brick-2,
-.grid-tpl-brick-3,
-.grid-tpl-teaser,
-.grid-tpl-image-list-left,
-.grid-tpl-image-list-right,
-.grid-tpl-tile-2x2,
-*[class*="grid-tpl-a-col-"],
-*[class*="grid-tpl-a-row-"]
-   {
-      display: -ms-grid !important;
-      display: grid !important;
-   }
-```
+init grid with `grid` most template init grid
+* grid
+
 ## grid template (parent)
 ```
 .grid-tpl-col-2
@@ -295,9 +281,9 @@
 ## breakpoints
 eg. bp-1200-d-block
 
-* ? = eg. d-block = media: all
-* bp-0-? = eg. bp-0-d-block = min-width: 0px
-* bp-576-? = eg. bp-576-d-block = min-width: 576px
-* bp-768-? = eg. bp-768-d-block = min-width: 768px
-* bp-992-? = eg. bp-992-d-block = min-width: 992px
-* bp-1200-? = eg. bp-1200-d-block = min-width: 1200px
+* ? = eg. grid-tpl-a-col-a11 = media: all
+* bp-0-? = eg. bp-0-grid-tpl-a-col-a11 = min-width: 0px
+* bp-576-? = eg. bp-576-grid-tpl-a-col-a11 = min-width: 576px
+* bp-768-? = eg. bp-768-grid-tpl-a-col-a11 = min-width: 768px
+* bp-992-? = eg. bp-992-grid-tpl-a-col-a11 = min-width: 992px
+* bp-1200-? = eg. bp-1200-grid-tpl-a-col-a11 = min-width: 1200px
