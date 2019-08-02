@@ -39,7 +39,7 @@ you need lang attribute in html tag
 0 to 10 eg. 1, 2, 3...
 
 0 to 50 in 4 Steps and 5 Steps eg. 12, 16, 20..., 10, 15, 20
-.text-height-? 
+* text-height-? = eg. text-height-16
 
 ## columns
 col = column
