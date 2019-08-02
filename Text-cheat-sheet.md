@@ -57,8 +57,7 @@ w = width
 
 0 to 50 in 4 Steps and 5 Steps eg. 12, 16, 20..., 10, 15, 20
 * text-col-g? = eg. text-col-g0 
-
-
+rule
 * text-col-rule-none
 * text-col-rule-hidden
 * text-col-rule-dotted
@@ -74,11 +73,14 @@ w = width
 
 0 to 10
 * text-col-rule-? = eg. text-col-rule-2
+
 text-col-rule-color = default black add this as class and use style for define custom color `--text-col-rule-color: red`
+
 ´´´
 .text-col-rule-color {column-rule-color: #000000 !important;}
 .text-col-rule-color {column-rule-color: var(--text-col-rule-color, #000000) !important;}
 ´´´
+
 0 to 500 in 25 Steps eg. 0, 25, 50...
 * text-col-w? = eg. text-col-w25
 
