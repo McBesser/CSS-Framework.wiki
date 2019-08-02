@@ -2,8 +2,8 @@
 init grid with `grid` most template init grid
 * grid
 
-tpl = template
-col = column
+tpl = template,
+col = column,
 a = area (tpl col combination eg. 11a is a = auto)
 ## grid template (parent)
 ```
