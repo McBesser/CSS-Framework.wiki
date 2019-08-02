@@ -57,7 +57,9 @@ w = width
 
 0 to 50 in 4 Steps and 5 Steps eg. 12, 16, 20..., 10, 15, 20
 * text-col-g? = eg. text-col-g0 
+
 rule
+
 * text-col-rule-none
 * text-col-rule-hidden
 * text-col-rule-dotted
